@@ -1,6 +1,6 @@
 # Privacy Policy — Batch Doc Exporter for Feishu & Lark
 
-This policy applies to version 1.3.1 and later versions of **Batch Doc Exporter for Feishu & Lark** for Microsoft Edge. This is an independent extension and is not affiliated with Feishu or Lark.
+This policy applies to versions 1.3.1 through 1.3.3 of **Batch Doc Exporter for Feishu & Lark** for Microsoft Edge. This is an independent extension and is not affiliated with Feishu or Lark.
 
 ## What the extension accesses
 
@@ -20,9 +20,9 @@ For privacy questions, use the support contact shown on this extension's Microso
 
 ---
 
-# 飞书 / Lark 批量导出到本地 隐私政策
+# 飞书 / Lark 批量导出 隐私政策
 
-本政策适用于 Microsoft Edge 上的「飞书 / Lark 批量导出到本地」1.3.1 及后续版本。本扩展是独立工具，并非飞书或 Lark 官方产品。
+本政策适用于 Microsoft Edge 上的「飞书 / Lark 批量导出」1.3.1 至 1.3.3。本扩展是独立工具，并非飞书或 Lark 官方产品。
 
 ## 访问哪些数据
 
